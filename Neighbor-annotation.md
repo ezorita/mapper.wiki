@@ -1,7 +1,7 @@
 # Neighbor annotation
 
 ## Annotation data structure
-Temporary data structure used in the annotation process:
+### Temporary data structure used in the annotation process
 
     bytes 0-1: Exact number of different neighbors.
     byte    2: Distance to closest neighbor.
@@ -14,7 +14,9 @@ Temporary data structure used in the annotation process:
 
 `NO_INFO`: the partial search of the `k`-mer did not produce any match but could have been matched by a subsequent query.
 
-If the number of mutations is greater than `M`, the alignment information is not stored. When the computation has finished, the information is compressed in a single byte:
+If the number of mutations is greater than `M`, the alignment information is not stored. When the computation has finished, the information is compressed in a single byte.
+
+### Compressed annotation data structure
 
     bit 7 - Locus alignment info.
     bit 6 - Locus alignment flag.
