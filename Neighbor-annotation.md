@@ -25,7 +25,7 @@ If the number of mutations is greater than `M`, the alignment information is not
     bit 1 * 
     bit 0 - Neighbor count
 
-If the locus has no neighbors (closest at distance > tau), Neighbor count is set to 0.
+**IMPORTANT NOTE:** Exact repeats are not considered in the annotation and must be manually checked by seeding during the mapping process. If the locus has no neighbors (closest at distance > tau), Neighbor count is set to 0.
 
     Neighbor count:
       value          neighbors
@@ -35,5 +35,3 @@ If the locus has no neighbors (closest at distance > tau), Neighbor count is set
       0x0D            51..100
       0x0E           101..500
       0x0F             > 500
-
-**IMPORTANT NOTE:** Exact repeats are not considered in the annotation and must be manually checked by seeding during the mapping process.
