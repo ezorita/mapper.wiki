@@ -25,13 +25,14 @@ If the number of mutations is greater than `M`, the alignment information is not
     bit 1 * 
     bit 0 - Neighbor count
 
-**IMPORTANT NOTE:** Exact repeats are not considered in the annotation and must be manually checked by seeding during the mapping process.
-
+Considerations:
 - If the locus has no neighbors (closest at distance > tau), Neighbor count is set to 0.
 - If `Locus alignment flag` is set, there is alignment information available for this `k`-mer.
 - The locus alignment info is the bitfield that contains information of mismatched positions. This bit corresponds to the 0-th position of the current locus, the 1st position of the previous locus, and so on.
 
-Neighbor count info: 
+**IMPORTANT NOTE:** Exact repeats are not considered in the annotation and must be manually checked by seeding during the mapping process.
+
+How to read the neighbor count field:
 
     Neighbor count:
       value          neighbors
