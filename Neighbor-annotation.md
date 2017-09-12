@@ -36,4 +36,4 @@ If the locus has no neighbors (closest at distance > tau), Neighbor count is set
       0x0C            21..50
       0x0D            51..100
       0x0E           101..500
-      0x0F             > 500
+      0x0F              > 500
