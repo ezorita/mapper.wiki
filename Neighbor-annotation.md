@@ -10,7 +10,8 @@
     M is max(3,tau).
 
     Special values:
-    bytes 0-1: set to 0xFFFF means "NO_INFO"
+    bytes 0-1 set to 0xFFFF: "NO_INFO", search returned no matches within distance 'd'.
+    bytes 0-1 all set to 0: Take same information as the previous suffix (if any).
 
 `NO_INFO`: the partial search of the `k`-mer did not produce any match but could have been matched by a subsequent query.
 
